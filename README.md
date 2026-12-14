@@ -11,11 +11,13 @@
   <p>One Bangladesh-first marketplace for discovery, checkout, delivery, returns, and the work behind the counter.</p>
 
   <p>
+    <a href="https://boilabin.com"><strong>Live Storefront → boilabin.com</strong></a>
+    &nbsp;·&nbsp;
     <a href="#the-whole-shopping-trip">The product</a>
     &nbsp;·&nbsp;
-    <a href="#follow-the-build">Follow the build</a>
+    <a href="./docs/README.md">Documentation</a>
     &nbsp;·&nbsp;
-    <a href="#run-it-locally">Run it locally</a>
+    <a href="./docs/roadmap.md">Roadmap</a>
     &nbsp;·&nbsp;
     <a href="#license">License</a>
   </p>
@@ -39,7 +41,7 @@
 
 ## The whole shopping trip
 
-Boilabin is being built for a familiar kind of shopping: you find something on your phone, compare it a few times, place the order, and then want one simple place to see what happens next.
+Boilabin is built for a familiar kind of shopping: you find something on your phone, compare it a few times, place the order, and then want one simple place to see what happens next.
 
 **Find a direction.** Categories, search, new arrivals, best sellers, and product pages help people move from “I need something” to a useful shortlist.
 
@@ -47,49 +49,24 @@ Boilabin is being built for a familiar kind of shopping: you find something on y
 
 **Finish without losing the thread.** Addresses, delivery choices, coupons, checkout, invoices, order progress, and returns stay connected.
 
-**Run the shop.** The admin workspace brings products, inventory, promotions, customers, orders, reviews, content, and reports into the same operating view.
+**Run the shop.** The back-office workspace brings products, inventory, promotions, customers, orders, reviews, content, and reports into the same operating view.
 
-## Follow the build
+## Documentation
 
-Open the parts that tell the product story most clearly:
+This public repository serves as the product overview and documentation hub for Boilabin. Application source code is maintained privately.
 
-- [Storefront routes](https://github.com/mdanikhasan-me/ecommerce-website/tree/main/src/app/%28store%29) · [frontend components](https://github.com/mdanikhasan-me/ecommerce-website/tree/main/src/frontend) · [checkout](https://github.com/mdanikhasan-me/ecommerce-website/blob/main/src/app/%28checkout%29/checkout/page.tsx)
-- [Admin workspace](https://github.com/mdanikhasan-me/ecommerce-website/tree/main/src/app/%28admin%29) · [catalog and order modules](https://github.com/mdanikhasan-me/ecommerce-website/tree/main/src/backend) · [Prisma schema](https://github.com/mdanikhasan-me/ecommerce-website/blob/main/prisma/schema.prisma)
-- [Quality workflow](https://github.com/mdanikhasan-me/ecommerce-website/blob/main/.github/workflows/quality.yml) · [database migrations](https://github.com/mdanikhasan-me/ecommerce-website/tree/main/prisma/migrations)
+- [Documentation Index](./docs/README.md) — Start here for the complete project guide
+- [Product Overview](./docs/overview.md) — What Boilabin is and how the shopping experience works
+- [Platform Architecture & Vision](./docs/platform-architecture.md) — How the storefront preview and full-stack marketplace come together
+- [Launch Roadmap](./docs/roadmap.md) — Current live storefront preview and upcoming production milestones
 
-## Run it locally
+## Live preview
 
-```bash
-git clone https://github.com/mdanikhasan-me/ecommerce-website.git
-cd ecommerce-website
-npm ci
-```
-
-Create `.env.local` with values for your PostgreSQL database and authentication setup:
-
-```env
-DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/boilabin?schema=public"
-NEXTAUTH_SECRET="replace-with-a-long-random-value"
-NEXTAUTH_URL="http://localhost:3000"
-NEXT_PUBLIC_SITE_URL="http://localhost:3000"
-```
-
-```bash
-npx prisma generate
-npx prisma migrate deploy
-npm run dev
-```
-
-Run the core checks with:
-
-```bash
-npm run check:static
-npm run build
-```
+Visit **[boilabin.com](https://boilabin.com)** to explore the interactive storefront UI (home collections, departments, categories, search & filters, product detail pages, variants, cart, wishlist, and comparison).
 
 ## License
 
-This repository is public to view. Reuse, copying, modification, redistribution, deployment, or use of the code, design, writing, images, and brand assets requires prior written permission. See the [Restricted Viewing License](./LICENSE).
+This repository is public to view. Reuse, copying, modification, redistribution, deployment, or use of the design, writing, images, and brand assets requires prior written permission. See the [Restricted Viewing License](./LICENSE).
 
 <br />
 
